@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Socket Server Test</title>
+</head>
+
+<body>
+<h2>Send GET Request</h2>
+<form action="http://localhost:8080/abc" method="get">
+    Name: <input type="text" name="name" />
+    <input type="submit" value="Click" />
+</form>
+
+<h2>Send POST Request</h2>
+<form action="http://localhost:8080/abc" method="post">
+    Name: <input type="text" name="name" />
+    <input type="submit" value="Click" />
+</form>
+
+<h2>Send Multipart Request</h2>
+<form action="http://localhost:8080/abc" method="post" enctype="multipart/form-data">
+    Name: <input type="text" name="name" /><br />
+    File: <input type="file" name="attachment" />
+    <input type="submit" value="Click" />
+</form>
+</body>
+
+</html>
